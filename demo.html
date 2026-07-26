@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Viral Video Idea & Script Generator Demo - SocialCraft AI</title>
+  <meta name="description" content="Test drive SocialCraft AI's interactive mock viral video idea & script generator. Get pattern-interrupt hooks, timed scripts, and visual shot lists.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon"><i class="fa-solid fa-bolt"></i></div>
+        <span class="gradient-text">SocialCraft AI</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="demo.html" class="nav-link active">Viral Demo</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm"><i class="fa-solid fa-arrow-left"></i> Exit Demo</a>
+        <button class="mobile-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="demo-workspace container">
+
+    <!-- Explicit Demo Disclaimer Banner -->
+    <div class="demo-disclaimer-banner">
+      <i class="fa-solid fa-circle-info"></i>
+      <span><strong>Interactive Tech Demo Notice:</strong> This website is a demonstration project. All AI outputs, scores, and scripts are simulated in real-time UI mockups. No actual AI processing or user data training is performed.</span>
+    </div>
+
+    <!-- Workspace Top Bar -->
+    <div class="workspace-header glass-card">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <i class="fa-solid fa-clapperboard" style="color: var(--coffee-primary); font-size: 1.2rem;"></i>
+        <span style="font-weight: 800; font-size: 1.1rem; font-family: var(--font-heading);">AI Viral Video Idea & Script Generator Demo</span>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--coffee-dark); font-weight: 700;">
+        <i class="fa-solid fa-bolt" style="color: var(--caramel-accent);"></i> 48 / 50 AI Video Credits
+      </div>
+    </div>
+
+    <!-- Main Generator Grid Split -->
+    <div class="demo-grid">
+
+      <!-- Left Creator Input Panel -->
+      <div class="creator-panel glass-card">
+        <div style="font-size: 1.15rem; font-weight: 800; font-family: var(--font-heading); display: flex; align-items: center; gap: 10px; color: var(--coffee-dark);">
+          <i class="fa-solid fa-wand-magic-sparkles" style="color: var(--coffee-primary);"></i>
+          <span>Video Concept Builder</span>
+        </div>
+
+        <!-- Quick Niche Templates -->
+        <div>
+          <div class="option-group-title">Quick Niche Templates</div>
+          <div class="prompt-templates">
+            <button class="template-chip" data-prompt="3 AI productivity tools that save 20 hours a week for creators.">🔥 Trending Tech Hook</button>
+            <button class="template-chip" data-prompt="Step-by-step formula for building a personal brand on LinkedIn and X.">💡 3-Step How-To Guide</button>
+            <button class="template-chip" data-prompt="Unboxing and testing the newest noise-canceling desk setup gear.">📦 Product Unboxing</button>
+            <button class="template-chip" data-prompt="Mind-blowing statistic about how short-form video algorithms work in 2026.">🤯 Viral Mind-Blower</button>
+          </div>
+        </div>
+
+        <!-- Prompt Topic Input -->
+        <div>
+          <div class="option-group-title">Topic or Video Niche</div>
+          <textarea id="viralPromptInput" class="prompt-textarea" placeholder="Type your video topic idea or target outcome here..."></textarea>
+        </div>
+
+        <!-- Video Format & Duration -->
+        <div>
+          <div class="option-group-title">Video Format & Duration</div>
+          <div class="duration-pills">
+            <button class="duration-pill">15 Seconds (Shorts/Reels)</button>
+            <button class="duration-pill active">30 Seconds (TikTok Trend)</button>
+            <button class="duration-pill">60 Seconds (Deep Dive)</button>
+          </div>
+        </div>
+
+        <!-- Audience Energy Profile -->
+        <div>
+          <div class="option-group-title">Audience Energy Profile</div>
+          <div class="tone-pills">
+            <button class="tone-pill active">Gen Z Energy</button>
+            <button class="tone-pill">Educational & Crisp</button>
+            <button class="tone-pill">Cinematic & Dramatic</button>
+            <button class="tone-pill">Storyteller</button>
+          </div>
+        </div>
+
+        <!-- Action Button -->
+        <button id="generateVideoConceptBtn" class="btn btn-primary btn-lg" style="width: 100%;">
+          <i class="fa-solid fa-bolt"></i> Generate Viral Video Concept
+        </button>
+      </div>
+
+      <!-- Right Output Board Panel -->
+      <div class="preview-panel glass-card" id="viralConceptOutput">
+
+        <!-- Initial Demo Output Card -->
+        <div class="viral-concept-card">
+          <div class="viral-badge-header">
+            <div>
+              <span style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase;">Format & Reach:</span>
+              <div style="font-weight: 800; font-size: 1.1rem; color: var(--coffee-dark);">
+                <i class="fa-brands fa-tiktok" style="color: var(--badge-tiktok);"></i> TikTok / <i class="fa-brands fa-instagram" style="color: var(--badge-reels);"></i> Reels / <i class="fa-brands fa-youtube" style="color: var(--badge-shorts);"></i> Shorts (30 Seconds)
+              </div>
+            </div>
+            <div class="viral-score-meter">
+              <i class="fa-solid fa-fire"></i> Viral Score: <strong>96%</strong>
+            </div>
+          </div>
+
+          <div class="hook-display-box">
+            <span style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--coffee-primary); display: block; margin-bottom: 6px;">
+              ⚡ Pattern-Interrupt Hook (0 - 3 Seconds)
+            </span>
+            "Stop scrolling if you care about your time. Here's the 1 AI tool nobody is talking about..."
+          </div>
+
+          <div style="display: flex; gap: 10px;">
+            <button class="btn btn-primary btn-sm"><i class="fa-regular fa-copy"></i> Copy Full Script</button>
+            <button class="btn btn-secondary btn-sm"><i class="fa-regular fa-bookmark"></i> Save Concept</button>
+          </div>
+        </div>
+
+        <!-- Timed Voiceover Script & Visual Shot List -->
+        <div class="viral-concept-card">
+          <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 16px; font-family: var(--font-heading); color: var(--coffee-dark);">
+            <i class="fa-solid fa-clapperboard" style="color: var(--coffee-primary);"></i> Timed Script & Visual Shot List
+          </h3>
+
+          <div class="script-timeline-step">
+            <div class="step-timestamp">00:00 - 00:03</div>
+            <div>
+              <span class="step-visual-tag"><i class="fa-solid fa-video"></i> VISUAL CUE: Fast zoom-in on face + bold text overlay</span>
+              <div style="color: var(--text-espresso); font-weight: 600;">"Stop scrolling if you care about your time. Here's the 1 AI tool nobody is talking about..."</div>
+            </div>
+          </div>
+
+          <div class="script-timeline-step">
+            <div class="step-timestamp">00:03 - 00:15</div>
+            <div>
+              <span class="step-visual-tag"><i class="fa-solid fa-desktop"></i> VISUAL CUE: Screen recording demo of workflow</span>
+              <div style="color: var(--text-espresso);">"Step 1: Instead of spending 5 hours drafting script hooks, let the autonomous viral engine generate timed storyboards instantly."</div>
+            </div>
+          </div>
+
+          <div class="script-timeline-step">
+            <div class="step-timestamp">00:15 - 00:30</div>
+            <div>
+              <span class="step-visual-tag"><i class="fa-solid fa-bullhorn"></i> VISUAL CUE: On-screen arrow pointing to bio link</span>
+              <div style="color: var(--text-espresso); font-weight: 600;">"Drop a comment below or check the link in bio to test the demo workspace right now!"</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
